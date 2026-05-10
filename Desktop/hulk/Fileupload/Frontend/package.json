@@ -1,0 +1,8 @@
+{
+  "name": "fileupload-frontend",
+  "version": "1.0.0",
+  "description": "File Upload & Data Processing Frontend",
+  "scripts": {
+    "start": "cd my-app && npm start"
+  }
+}
